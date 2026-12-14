@@ -10,8 +10,8 @@
 | ft_printf | printf 재구현 | C | | [42-ft_printf](https://github.com/jihoon42/42-ft_printf) |
 | get_next_line | file descriptor에서 한 줄씩 읽는 함수 | C | | [42-get_next_line](https://github.com/jihoon42/42-get_next_line) |
 | Born2beroot | 가상 머신에 Debian 서버를 설치하고 계정, 방화벽, SSH 정책을 설정한 기록 | - | | [42-Born2beroot](https://github.com/jihoon42/42-Born2beroot) |
-| minitalk | UNIX signal로 문자열을 보내는 client와 받는 server | C | | [42-minitalk-clean](https://github.com/jihoon42/42-minitalk-clean) |
-| push_swap | 스택 두 개와 정해진 연산만으로 정렬하는 프로그램 | C | | [42-push_swap-clean](https://github.com/jihoon42/42-push_swap-clean) |
-| fract-ol | MiniLibX로 그리는 Mandelbrot, Julia, Burning Ship, Tricorn, Mandelbox 프랙탈 | C | | [42-fract-ol-fin](https://github.com/jihoon42/42-fract-ol-fin) |
-| minishell | bash의 일부를 다시 구현한 셸 | C | 2인 팀 | [minishell-jkim2](https://github.com/jihoon42/minishell-jkim2) |
-| philosophers | 식사하는 철학자 문제. thread와 mutex 판, process와 semaphore 판 | C | | [Philo-cluster-ver](https://github.com/jihoon42/Philo-cluster-ver) |
+| minitalk | UNIX signal로 문자열을 보내는 client와 받는 server | C | | [42-minitalk](https://github.com/jihoon42/42-minitalk) |
+| push_swap | 스택 두 개와 정해진 연산만으로 정렬하는 프로그램 | C | | [42-push_swap](https://github.com/jihoon42/42-push_swap) |
+| fract-ol | MiniLibX로 그리는 Mandelbrot, Julia, Burning Ship, Tricorn, Mandelbox 프랙탈 | C | | [42-fract-ol](https://github.com/jihoon42/42-fract-ol) |
+| minishell | bash의 일부를 다시 구현한 셸 | C | 2인 팀 | [42-minishell](https://github.com/jihoon42/42-minishell) |
+| philosophers | 식사하는 철학자 문제. thread와 mutex 판, process와 semaphore 판 | C | | [42-philosophers](https://github.com/jihoon42/42-philosophers) |
